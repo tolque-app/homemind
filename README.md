@@ -20,6 +20,8 @@ HomeMind includes [Ollama](https://ollama.com), which runs the AI models, so the
 
 ## Good to know
 
+- Your chats and settings are kept in one file on your computer, `%APPDATA%\app.homemind.desktop\homemind.db`. Nothing is uploaded.
+- **Settings → Storage & privacy** shows how much space HomeMind uses. You can delete old chats, file backups or models there, or erase everything.
 - Models are stored in `%USERPROFILE%\.ollama\models`, so they are shared with any other Ollama on the computer and are kept if you reinstall HomeMind.
 - If Ollama is already running, HomeMind uses it. Otherwise it starts its own copy and stops it when you close HomeMind.
 - To uninstall, use **Settings → Apps → Installed apps → HomeMind**.
